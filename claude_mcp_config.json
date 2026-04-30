@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "youtube": {
+      "command": "python3",
+      "args": ["/ABSOLUTE/PATH/TO/youtube_mcp_server.py"],
+      "env": {}
+    }
+  }
+}
